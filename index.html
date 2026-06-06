@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mock Interview Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+
+    <div id="welcomeScreen" class="welcome-screen">
+
+        <h1>🎯 AI Mock Interview Assistant</h1>
+
+        <p>Welcome Candidate 👋</p>
+
+        <input
+            type="text"
+            id="candidateName"
+            placeholder="Enter Your Name">
+
+        <select id="role">
+
+            <option value="python">
+                Python Developer
+            </option>
+
+            <option value="java">
+                Java Developer
+            </option>
+
+            <option value="web">
+                Web Developer
+            </option>
+
+            <option value="dataanalyst">
+                Data Analyst
+            </option>
+
+            <option value="cybersecurity">
+                Cyber Security Analyst
+            </option>
+
+        </select>
+
+        <button onclick="startInterview()">
+            🚀 Start Interview
+        </button>
+
+    </div>
+
+    <!-- Interview Section -->
+
+    <div class="container" id="interviewSection">
+
+        <h1>🎯 AI Mock Interview Assistant</h1>
+
+        <!-- Question Counter -->
+
+        <div class="progress" id="progress">
+            Question 1 of 5
+        </div>
+
+        <!-- Timer -->
+
+        <div class="timer-box">
+            ⏳ Time Left:
+            <span id="timer">30</span> sec
+        </div>
+
+        <!-- Question -->
+
+        <div class="question-box">
+            <h2 id="question"></h2>
+        </div>
+
+        <!-- Answer Box -->
+
+        <textarea
+            id="answer"
+            placeholder="Type your answer here or use voice input...">
+        </textarea>
+
+        <p class="voice-note">
+            🎤 Click "Voice Answer" and speak clearly in English.
+        </p>
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+
+            <button onclick="startVoice()">
+                🎤 Voice Answer
+            </button>
+
+            <button onclick="submitAnswer()">
+                ✅ Submit Answer
+            </button>
+
+        </div>
+
+        <!-- Final Report -->
+
+        <div class="report" id="report">
+
+            <h2>📊 Final Interview Report</h2>
+
+            <p>
+                Communication:
+                <span id="finalComm"></span>/10
+            </p>
+
+            <p>
+                Technical Knowledge:
+                <span id="finalTech"></span>/10
+            </p>
+
+            <p>
+                Pronunciation:
+                <span id="finalPron"></span>/10
+            </p>
+
+            <div id="overall"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
